@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Gradient Background -->
+    <path
+        android:fillColor="#6750A4"
+        android:pathData="M100,100m-100,0a100,100 0,1 1,200 0a100,100 0,1 1,-200 0" />
+
+    <!-- Outer Gear (Technical Symbol) -->
+    <path
+        android:fillColor="#8F78D4"
+        android:pathData="M100,45 L110,45 L112,35 L88,35 L90,45 L100,45 Z M140,55 L148,48 L155,55 L148,62 L140,55 Z M155,100 L165,100 L165,110 L155,110 L155,100 Z" />
+
+    <!-- Open Book -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,150 L100,80 L160,70 L160,140 L100,150 Z" />
+    <path
+        android:fillColor="#EADDFF"
+        android:pathData="M100,150 L100,80 L40,70 L40,140 L100,150 Z" />
+
+    <!-- Bridge Symbol -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M60,110 Q100,90 140,110" />
+
+    <!-- Text Placeholder for NN -->
+    <path
+        android:fillColor="#6750A4"
+        android:pathData="M75,95 L85,95 L85,125 L75,125 Z M115,95 L125,95 L125,125 L115,125 Z" />
+</vector>

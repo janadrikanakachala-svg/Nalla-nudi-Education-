@@ -1,0 +1,41 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="150dp"
+    android:viewportWidth="300"
+    android:viewportHeight="150">
+
+    <!-- Background Gradient-like shapes -->
+    <path
+        android:fillColor="#F3E5F5"
+        android:pathData="M0,0 h300 v150 h-300 z" />
+
+    <!-- Stylized Book & Bridge -->
+    <path
+        android:fillColor="#6750A4"
+        android:pathData="M150,30 L220,40 L220,110 L150,120 L80,110 L80,40 L150,30 Z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M150,115 L150,45 L210,55 L210,105 L150,115 Z" />
+
+    <path
+        android:fillColor="#EADDFF"
+        android:pathData="M150,115 L150,45 L90,55 L90,105 L150,115 Z" />
+
+    <!-- NN Initials -->
+    <path
+        android:fillColor="#6750A4"
+        android:pathData="M105,65 h10 v30 h-10 z M135,65 h10 v30 h-10 z" />
+
+    <!-- Bridge Arc -->
+    <path
+        android:strokeColor="#7E57C2"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M110,130 Q150,110 190,130" />
+
+    <!-- App Name Text Placeholder in Vector -->
+    <path
+        android:fillColor="#6750A4"
+        android:pathData="M40,135 h220 v10 h-220 z" />
+</vector>
